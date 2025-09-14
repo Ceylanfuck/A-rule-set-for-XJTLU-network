@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mail.xjtlu.edu.cn",
+        "core.xjtlu.edu.cn",
+        "uim.xjtlu.edu.cn",
+        "utalk.xjtlu.edu.cn",
+        "sso.xjtlu.edu.cn",
+        "netauth.xjtlu.edu.cn",
+        "box.xjtlu.edu.cn",
+        "sport.xjtlu.edu.cn",
+        "student.xjtlu.edu.cn",
+        "intranet.xjtlu.edu.cn",
+        "esupport.xjtlu.edu.cn",
+        "learningmall.xjtlu.edu.cn",
+        "library.xjtlu.edu.cn",
+        "lib.xjtlu.edu.cn",
+        "libguides.lib.xjtlu.edu.cn",
+        "pure.xjtlu.edu.cn",
+        "ras.xjtlu.edu.cn",
+        "portal.xjtlu.edu.cn",
+        "ebridge.xjtlu.edu.cn",
+        "xjtlu.edu.cn"
+      ]
+    }
+  ]
+}
